@@ -38,6 +38,5 @@ accuracy = accuracy_score(y_test, y_pred);
 print(f"\nAccuracy: {accuracy:.2f}");
 
 
-print()
 print(f"{X_test.shape[0]} samples were tested, and the model achieved an accuracy of {accuracy:.2f}.")
 
