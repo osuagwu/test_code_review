@@ -37,6 +37,7 @@ from sklearn.metrics import accuracy_score;
 accuracy = accuracy_score(y_test, y_pred);
 print(f"\nAccuracy: {accuracy:.2f}");
 
+print(f"\nThe model was trained on {X_train.shape[0]} samples and tested on {X_test.shape[0]} samples.");
 
 print(f"{X_test.shape[0]} samples were tested, and the model achieved an accuracy of {accuracy:.2f}.")
 
